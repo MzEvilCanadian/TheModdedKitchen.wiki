@@ -49,6 +49,9 @@ Chop cheese and add to plated chili. For sour cream take cream and knead then ad
 ### Chili Dog
 Cook a hotdog and place on a bun. Add chili, grated cheese, and plate.
 
+### Lasagna
+Fill pot with water and uncooked pasta then cook. Add tomato sauce then add grated cheese, and chopped meat then cook. Makes 6 portions.
+
 # Desserts
 
 ### Apple Crisp
